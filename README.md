@@ -17,8 +17,8 @@ Aspiring **Windows Systems Administrator** working to breakout into a DevOps rol
 
 ### 🏆 Certifications & Badges
 
-| Certification | Issuer | Status | Credential |
-| :--- | :--- | :--- | :--- |
+| Certification | Issuer | Status |
+| :--- | :--- | :--- |
 | **CompTIA Security+** | CompTIA | ✅ Earned |
 | **CompTIA Server+** | CompTIA | ✅ Earned |
 | **Srum Master Certified** | ScrumStudy | ✅ Earned |
